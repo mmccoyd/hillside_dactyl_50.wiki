@@ -1,104 +1,126 @@
-# Tools and Parts
+# Parts
 
-This is a high level roadmap and check off list of the tools and parts needed. 
+These are the parts I used.
+There are many other options;
+	the other parts pages mention some.
 
-For simplicity, it lists one option per part.
-See [Parts Alternatives](./Parts Alternatives.md) for more options and some discussion.
+The first column is for ✓ing off when a part is in hand, ordered, or defered.
+The qualtity is __as installed__, a few spares are handy. Costs are before tax and shipping.
 
-## Tools
+## Core
 
-   | Tool                   | Type               | Num | Cost | Shop                     |
----| ---                    | ---                | ---:| ---: | ---                      |
- ✓ | Heat-Set insert for soldering iron | 4-40 / M3   |  1| \$10  | [Adafruit](https://www.adafruit.com/product/4239)|
- - | Alen keys for screw heads     |             |   |      | McKaster-Carr |
- ✓ | Flux pen                              | | 1 | \$8 | [AdaFruit](https://www.adafruit.com/product/3468)|
- ✓ | Soldering iron, solder, etc   |             |   |      | AdaFruit |
- - | Blue Tach Adhesive            |             |   | \$6  | [Amazon](https://www.amazon.com/Blu-Tack-S050Q-Reusable-Adhesive-75g/dp/B001FGLX72) | 
 
-## Parts: Core Keyboard
+### Body
 
-The first column is for ✓ing things off once you have each item in hand, ordered, or defered.
-The qualtity is *as installed*, a few spares are handy depending on the part. Costs are before tax and shipping.
+   | Part                  | Type                           | Num | Cost | Shop                   |
+---| ---                   | ---                            | ---:| ---: | ---                    |
+o  | Body              | 3D print (Resin or Nylon SLS)  |   2 | \$14 - \$40 | [JLC-3DP]       |
+o  | Bottom            | 3D print (Nylon SLS)           |   2 | \$14 | [JLC-3DP] or SendCutSend (metal) |
+✓  | Heat-set insert   | M3 x 4mm                       | 14 |  \$6 / 50| [Adafruit][Adafruit_screw_inset], [McMaster Carr][McMaster Carr_screw_inset], [DigiKey][DigiKey_screw_inset]  |
+✓  | Screw - shield    | M3 x 6mm, button head                      | 4 |  \$6 / 100 | [McMaster Carr 18-8][McMaster-screwbutton]  |
+✓  | Screw - bottom    | M3 x 6mm, countersink flat head standard   | 12 |  \$6 |  [McMaster Carr 18-8][McMaster-screwflat] |
 
-### Dactyl Body
+[JLC-3DP]: https://jlc3dp.com/3d-printing-quote
+[Adafruit_screw_inset]: https://www.adafruit.com/product/4255
+[McMaster Carr_screw_inset]: https://www.mcmaster.com/94459A130/
+[DigiKey_screw_inset]: https://www.digikey.com/en/products/detail/adafruit-industries-llc/4255/10244656
+[McMaster-screwflat]: https://www.mcmaster.com/92125A126/
+[McMaster-screwbutton]: https://www.mcmaster.com/92095A179/
 
-   | Part                  | Type                           | Num | Cost | Shop                       |
----| ---                   | ---                            | ---:| ---: | ---                        |
-n  | Upper                 | 3D print (Nylon SLS)           |   2 | \$44 | [JLC 3DP](https://jlc3dp.com/3d-printing-quote) |
-n  | Bottom plate          | 3D print (Nylon SLS)           |   2 | \$16 | [JLC 3DP](https://jlc3dp.com/3d-printing-quote) or SendCutSend (metals) |
-n  | (Wiring frame thumbs) | 3D print (Nylon SLS)           |  (2)| (\$6)| [JLC 3DP](https://jlc3dp.com/3d-printing-quote) |
-n  | (Wiring frame keywell)| 3D print (Nylon SLS)           |  (2)| (\$16)| [JLC 3DP](https://jlc3dp.com/3d-printing-quote) |
-✓  | Heat-Set Inserts      | M3 x 4mm                       | ~20 |  \$6 / 50| [Adafruit](https://www.adafruit.com/product/4255), [McMaster Carr](https://www.mcmaster.com/94459A130/), [DigiKey](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4255/10244656) |
-L  | Screws M3 for bottom           | M3 x 6mm, flat head standard countersink  | ~20 |  \$6 | [McMaster Carr 18-8 SS hex head works](https://www.mcmaster.com/products/screws/fastener-head-type~flat/flat-head-profile~standard/drive-style~hex/material~stainless-steel-2/material~18-8-stainless-steel/thread-size~m3/?s=m3+screws)  |
-L  | Screws M3 for breakout          | M3 x 6mm, button head (or the countersink)   | 4 |  \$2 | McMaster Carr  |
-L  | Screws M1.6 for display          | M1.6 x mm, button head (or the countersink)   | 4 |  \$2 | McMaster Carr  |
 
 ### Key Matrix
 
-   | Part                 | Type                     | Num | Cost | Shop     |
----| ---                  | ---                      | ---:| ---: | ---      |
-n  | Amoeba Choc 14       | PCB 1.2 mm w/ PCBA diode |  50 | \$22 | [JLC Fab & PCBA for 120](https://cart.jlcpcb.com/quote) |
-n  | Mill-Max key sockets | 7305-0-15-15-47-27-10-0  | 100 | \$27 | [Mouser](https://www.mouser.com/ProductDetail/Mill-Max/7305-0-15-15-47-27-10-0?qs=QVz7UnnaAAGZJgZDI7Hd%2FA%3D%3D), [DigiKey](https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/7305-0-15-15-47-27-10-0/1765737) |
-✓  | Wire                    | Silicone 30 AGW stranded | ~4m |  \$2 | [Adafruit](https://www.adafruit.com/product/2051)  |
+   | Part           | Type                     | Num | Cost | Shop     |
+---| ---            | ---                      | ---:| ---: | ---      |
+✓  | Amoeba         | Choc 14 PCB 1.2 mm w/ PCBA         |  50 | \$22 / 120 | [JLC-PCB]|
+✓  | Socket         | Mill-Max  7305-0-15-15-47-27-10-0  | 100 | \$33 | [Mouser][Mouser-millmax], [DigiKey][DigiKey-millmax] |
+✓  | Wire single    | 30 AGW silicone stranded between amoeba   | ~4m |  \$5 | [Adafruit][Adafruit-wiresilicone]  |
+✓  | Wire ribbon    | 30 AGW silicone stranded to shield        | ~4m |  \$5 | [Adafruit][Adafruit-ribbonsilicone] |
 
-### MCU with Breakout PCB
+[Mouser-millmax]: https://www.mouser.com/ProductDetail/Mill-Max/7305-0-15-15-47-27-10-0?qs=QVz7UnnaAAGZJgZDI7Hd%2FA%3D%3D
+[DigiKey-millmax]: https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/7305-0-15-15-47-27-10-0/1765737
+[Adafruit-wiresilicone]: https://www.adafruit.com/product/2003
+[Adafruit-ribbonsilicone]: https://www.adafruit.com/product/3889
 
-   | Part               | Type            | Num | Cost | Shop            |
----| ---                | ---             | ---:| ---: | ---             |
-n  | Breakout board     | PCB 1.6 mm with PCBA   |   2 | \$30 ish  | [JLC Fab & PCBA for 5 pairs](https://cart.jlcpcb.com/quote) |
-✓  | MCU                | Nice!Nano       |   2 | \$50 | [LittleKeyboards](https://www.littlekeyboards.com/collections/mcus/products/nice-nano), [NiceKeyboards](https://nicekeyboards.com/nice-nano/#find-a-store) |
-✓  | MCU sockets        | high or low     |   4 |      | DigiKey         |
-✓  | Reset switch       | side press      |   2 |      | DigiKey         |
+### Shield and MCU
 
-### Battery or Split
-   | Part            | Type                     | Num | Cost | Shop    |
----| ---             | ---                      | ---:| ---: | ---     |
-✓  | Battery         | JST-PH plug 2-pin, ~400 mAh     |   2 | \$14 | [Adafruit](https://www.adafruit.com/category/574)  |
-✓  | Connector header | JST-PH 2-pin                    |   2 | \$2  | [DigiKey](https://www.digikey.com/en/products/detail/jst-sales-america-inc/S2B-PH-K-S/926626) |
-✓  | On/off switch   | side                     |   2 |      | DigiKey |
--  | Extension cable | JST-PH 2-pin, 100 mm     |   2 |  \$4 |   ??    |
+   | Part               | Type                  | Num | Cost | Shop            |
+---| ---                | ---                   | ---:| ---: | ---             |
+✓  | Shield             | PCB 1.6 mm with PCBA  |   2 | \$30 / 5 pair | [JLC-PCB]|
+✓  | MCU Socket         | Mill-Max ultra low 315-43-112-41-003000    |   4 |     | [DigiKey][DigiKey-socketrow]        |
+✓  | Socket Pins        | Mill-Max 3320-0-00-15-00-00-03-0 |  48 |    | [DigiKey][DigiKey-pins]
+✓  | MCU                | Nice!Nano wireless    |   2 | \$50 |  [Nice!nano] |
+✓  | Reset switch       | Side press            |   2 |      | DigiKey         |
 
-   | Part            | Type                     | Num | Cost | Shop    |
----| ---             | ---                      | ---:| ---: | ---     |
-✓  | USB-C cable for split| USB 2.0 is fine        |  1  |  \$5   | [Sparkfun USB 2.0 3'](https://www.sparkfun.com/products/16905)        |
+[JLC-PCB]: https://cart.jlcpcb.com/quote
+[DigiKey-socketrow]: https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/315-43-112-41-003000/4455232
+[DigiKey-pins]: https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/3320-0-00-15-00-00-03-0/4147392
+[Nice!nano]: https://nicekeyboards.com/nice-nano
+[LittleKeyboards-mcu]: https://www.littlekeyboards.com/collections/mcus/products/nice-nano
+[NiceKeyboards-mcu]: https://nicekeyboards.com/nice-nano/#find-a-store
+
+
+### Battery
+   | Part            | Type                        | Num | Cost | Shop    |
+---| ---             | ---                         | ---:| ---: | ---     |
+✓  | On/off switch   | side                        |   2 |      | DigiKey |
+✓  | JST Jack        | JST-PH 2-pin horizontal     |   2 | \$2  | [DigiKey][DigiKey-jst] |
+✓  | Battery         | JST-PH plug 2-pin, ~400 mAh |   2 | \$14 | [Adafruit][Adafruit-bat]  |
+
+[Adafruit-bat]: https://www.adafruit.com/category/574
+[DigiKey-jst]: https://www.digikey.com/en/products/detail/jst-sales-america-inc/S2B-PH-K-S/926626
+
 
 ### Switches and Keycaps
    | Part          | Type                     | Num | Cost | Shop               |
 ---| ---           | ---                      | ---:| ---: | ---                |
-✓  | Switches      | Choc v1                  | 50  | \$25 - \$45 |  [Lowprokb](https://lowprokb.ca/products/ambients-silent-choc-switches) |
-?  | Keycaps       | Choc v1                  | 50  | \$20 - \$50 |  [MoErgo](https://www.moergo.com/collections/moergo-keycap-collection), [SplitKB](https://splitkb.com/collections/switches-and-keycaps?filter.p.m.my_fields.switch_compatibility=Kailh+Choc), [Lowprokb](https://lowprokb.ca/collections/keycaps), [Asymplex](https://www.asymplex.xyz/product/cs-chicago-stenographer-profile)        |
+✓  | Switch        | Choc v1                  | 50  | \$25 - \$45 |  [Lowprokb] |
+✓  | Keycap        | Choc v1                  | 50  | \$20 - \$50 |  [MoErgo][MoErgo-cap], [SplitKB][SplitKB-cap], [Lowprokb][Lowprokb-cap], [Asymplex][Asymplex-cap] |
 
-## Parts: Optional
+[Lowprokb]: https://lowprokb.ca/products/ambients-silent-choc-switches
+[MoErgo-cap]: https://www.moergo.com/collections/moergo-keycap-collection
+[SplitKB-cap]: https://splitkb.com/collections/switches-and-keycaps?filter.p.m.my_fields.switch_compatibility=Kailh+Choc
+[Lowprokb-cap]: https://lowprokb.ca/collections/keycaps
+[Asymplex-cap]: https://www.asymplex.xyz/product/cs-chicago-stenographer-profile
 
-### Bump-ons and Tenting
 
-   | Part                     | Type              | Num | Cost | Shop            |
----| ---                      | ---               | ---:| ---: | ---             |
-✓  | Bump-ons                 |                   | ~20 |      | Amazon          |
-n  | small magnets for base   |                   | ~20 |      | Amazon / McMaster  |
-L  | Metal plate or ring      |                   |   2 | \$10 | Amazon          |
-L  | Phone magnetic mount     | to 1/4"           |   2 |      | Amazon          |
-L  | Tripod or base           | Z- camera mount   |   2 |      |                 |
-   | (Nut inside base plate)  | (1/4" for tripod) | (2) |      | (McMaster Carr) |
+## Optional
 
-### LEDs
+### Building aids
 
-   | Part            | Type                     | Num | Cost | Shops   |
----| ---             | ---                      | ---:| ---: | ---     |
-✓  | LEDs            | SK6812-MINI-E            |   4 |      | DigiKey, Adafruit |
-✓  | On/off switch   | side                     |   2 |      | DigiKey |
+   | Part                      | Type              | Num | Cost | Shop      |
+---| ---                       | ---               | ---:| ---: | ---       |
+o  | Wiring frame - keywell    | 3D print (Resin)  |   2 |  \$6 | [JLC-3DP] |
+o  | Wiring frame - thumb      | 3D print (Resin)  |   2 |  \$2 | [JLC-3DP] |
+
+### Bump-ons, Tenting, or Back-hook
+
+   | Part                       | Type              | Num | Cost | Shop            |
+---| ---                        | ---               | ---:| ---: | ---             |
+✓  | Stand: phone ring or plate | Steel             |  2  | \$40 | [SendCutSend]     |
+✓  | Stand: glue                | super glue works  |     | \$5  |                |
+✓  | Stand: angled magnetic     | Phone UGREEN      |  2  | \$46 | [Amazon UGREEN]   |
+✓  | Back-hook: body            | 3D print (Nylon SLS) |  2| \$3 | [JLC-3DP]       |
+nL | Back-hook: magnet          | 6 mm x 3 mm       |  8  | \$10 | McMaster        |
+✓  | Bump-on                    | Dragon scales     | ~20 |      | Amazon          |
+
+[SendCutSend]: https://sendcutsend.com
+[Amazon UGREEN]: https://www.amazon.com/UGREEN-Foldable-Phone-Stand-Holder/dp/B0C22V8WSF
+
+### LED
+
+   | Part            | Type                     | Num | Cost      | Shops   |
+---| ---             | ---                      | ---:| ---:      | ---     |
+✓  | On/off switch   | side                     |   2 |           | DigiKey |
+✓  | LED bare        | 5 mm diffused red        |   2 | \$4 / 25  | [Adafruit](https://www.adafruit.com/product/299) |
+✓  | LED smart       | SK6812-MINI-E            |   4 |  \$3 / 10 | [Digi-Key](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4960/14302512), [Keebio](https://keeb.io/collections/diy-parts/products/sk-6812-mini-e-rgb-leds-12-pack), [Adafruit](https://www.adafruit.com/product/4960), [KeyHive](https://keyhive.xyz/shop/rgb-leds) |
+
 
 ### Display
 
    | Part            | Type                     | Num | Cost | Shop            |
 ---| ---             | ---                      | ---:| ---: | ---             |
-✓  | Display         | Nice!View w/ header      |   2 | \$40 | [NiceKeyboards](https://nicekeyboards.com/nice-view#find-a-store) |
-✓  | Jumper cable    | 5-pin, 0.1" pitch, 6-8"  |   2 |      | [Adafruit](https://www.adafruit.com/product/4937)   |
-L  | vic cable and PCB hearder |
-
-
-### Key Matrix extra security
-   | Part            | Type                     | Num | Cost | Shop            |
----| ---             | ---                      | ---:| ---: | ---             |
-n  | Screws M1.6 x 5 mm | standard              | 50 | \$16| [McMaster Carr] |
-n  | Screws M1.6 x 5 mm | Self thread for plastic  | 50 | \$16| [McMaster Carr](https://www.mcmaster.com/96817A401/) |
+✓  | Display         | Nice!View                |   2 | \$40 | [NiceKeyboards](https://nicekeyboards.com/nice-view#find-a-store) |
+✓  | Holding washers |                          |   4 |  \$2 | [SendCutSend]      |
+✓  | Screws M2 x 4   | button head              |   4 |  \$2 | McMaster Carr  |
+✓  | Wire ribbon     | 30 AGW silicone stranded | ~30 cm |  \$5 |   |

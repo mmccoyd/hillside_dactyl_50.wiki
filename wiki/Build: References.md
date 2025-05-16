@@ -1,4 +1,7 @@
-# Guides for various steps
+# Build: References
+
+These are some references that may be of use.
+
 
 [Heat-set Video](https://www.youtube.com/watch?v=AJ9JT_pHqAw&t=1944s)
 
