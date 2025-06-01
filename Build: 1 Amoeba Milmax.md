@@ -1,5 +1,7 @@
 # Build: Matrix amoeba Mill-Max sockets
 
+![Adding Mill-Max](./image/build/s1_add_millmax.png)
+
 ## Parts
 
 -   Amoeba

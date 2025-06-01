@@ -1,5 +1,6 @@
 
 
+![Body stuffed](./image/build/s5_body_stuffed.png)
 
 ## Body prep
 
@@ -29,3 +30,6 @@ fully screwed in it will create a slight bump on the upper body
 around the display bevel.
 
 Hot glue for the keywell edge is an option that avoids that.
+
+
+![Body shield in](./image/build/s5_body_shield_in.png)

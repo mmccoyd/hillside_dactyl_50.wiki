@@ -1,5 +1,7 @@
 # Build: Shield
 
+![Shield core](./image/build/s4_shield_core.png)
+
 It is best to add the small parts to the shield
     before adding a nest of wires above it.
 Adding  these components is fairly standard for any keyboard.

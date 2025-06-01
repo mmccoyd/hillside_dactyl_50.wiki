@@ -6,6 +6,7 @@ Most any small-gauge wire will work, but each has pros and cons.
     -   Good within the Amoeba grid.
     -   Easy to insert into one side, flip over, and solder
 -   Stranded comes in smaller and silicone.
+    But can leave a mess of tiny cut strand threads.
 -   Ribbon reduces clutter.
     -   Good for links to the shield.
 

@@ -2,6 +2,8 @@
 
 In several places, many parts would work. Here are a few alternatives.
 
+For parts on the shield, see the shield wiki.
+
 ## Battery sizes
 
 -   110 mAh 301230 are what people use under the MCU on flat boards.
@@ -93,6 +95,15 @@ filtering for:
 -   Lens transparency: diffuse
 -   Lens size: 5mm, T-1 3/4
 -   Lens color: red
+
+
+## Keycaps
+
+The following stock keycaps fit fine in the keywell and thumb cluster:
+    MBK, MoErgo MCC, LoProKB LDSA, Asymplex Chicago Steno, 
+I expect the LoProKB DDC would fit fine as well.
+I think cylindrical ones make the most sense,
+    and the slight extra contour of the Asymplex is nice.
 
 ## Amoeba screws: M1.6 screws self threading for plastic
 

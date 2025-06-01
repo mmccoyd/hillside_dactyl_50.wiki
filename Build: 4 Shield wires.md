@@ -1,5 +1,7 @@
 # Build: Shield wires
 
+![Shield wires](./image/build/s4_shield_wires.png)
+
 -   Matrix to Shield
     -   Rows: 4 wire ribbon cable 20 cm
     -   Cols: 6 wire ribbon cable 20 cm
@@ -24,3 +26,7 @@ This works well connecting at the back of the columns and is how I
 wired the alpha.1 version.
 It is mostly about using long ribbon and stuffing it all in
     when we put the shield in the case.
+
+
+
+![Shield wired](./image/build/s4_shield_wired.png)
