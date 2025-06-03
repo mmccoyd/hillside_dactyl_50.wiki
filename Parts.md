@@ -4,8 +4,8 @@ These are the parts I used.
 There are many other options;
 	the other parts pages mention some.
 
-The first column is for ✓ing off when a part is in hand, ordered, or defered.
-The qualtity is __as installed__, a few spares are handy. Costs are before tax and shipping.
+The first column is for ✓ing off when a part is in hand, ordered, or deferred.
+The quantity is __as installed__, a few spares are handy. Costs are before tax and shipping.
 
 ## Core
 
@@ -42,6 +42,7 @@ The qualtity is __as installed__, a few spares are handy. Costs are before tax a
 [Adafruit-wiresilicone]: https://www.adafruit.com/product/2003
 [Adafruit-ribbonsilicone]: https://www.adafruit.com/product/3889
 
+
 ### Shield and MCU
 
 The [shield wiki](https://github.com/mmccoyd/hillside_dactyl_shield/wiki)
@@ -50,10 +51,10 @@ The [shield wiki](https://github.com/mmccoyd/hillside_dactyl_shield/wiki)
 |   | Part               | Type                  | Num | Cost | Shop            |
 |---| ---                | ---                   | ---:| ---: | ---             |
 |   | Shield             | PCB 1.6 mm with PCBA  |   2 | \$30 / 5 pair | [JLC-PCB]|
-|   | MCU Socket         | Mill-Max ultra low 315-43-112-41-003000    |   4 |     | [DigiKey] [DigiKey-socketrow]        |
+|   | MCU Socket         | Mill-Max ultra low 315-43-112-41-003000    |   4 |     | [DigiKey][DigiKey-socketrow]        |
 |   | Socket Pins        | Mill-Max 3320-0-00-15-00-00-03-0 |  48 |    | [DigiKey][DigiKey-pins]
 |   | MCU                | Nice!Nano wireless    |   2 | \$50 |  [Nice!nano] |
-|   | Reset switch       | Side press            |   2 |      | DigiKey         |
+|   | Reset switch       | APEM MJTP1117         |   2 |      | DigiKey         |
 
 [JLC-PCB]: https://cart.jlcpcb.com/quote
 [DigiKey-socketrow]: https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/315-43-112-41-003000/4455232
@@ -66,7 +67,7 @@ The [shield wiki](https://github.com/mmccoyd/hillside_dactyl_shield/wiki)
 ### Battery
 |   | Part            | Type                        | Num | Cost | Shop    |
 |---| ---             | ---                         | ---:| ---: | ---     |
-|   | On/off switch   | side                        |   2 |      | DigiKey |
+|   | On/off switch   | C&K JS Series JS202011AQN   |   2 |      | DigiKey |
 |   | JST Jack        | JST-PH 2-pin horizontal     |   2 | \$2  | [DigiKey][DigiKey-jst] |
 |   | Battery         | JST-PH plug 2-pin, ~400 mAh |   2 | \$14 | [Adafruit][Adafruit-bat]  |
 
@@ -89,12 +90,33 @@ The [shield wiki](https://github.com/mmccoyd/hillside_dactyl_shield/wiki)
 
 ## Optional
 
+
 ### Building aids
 
 |   | Part                      | Type              | Num | Cost | Shop      |
 |---| ---                       | ---               | ---:| ---: | ---       |
 |   | Wiring frame - keywell    | 3D print (Resin)  |   2 |  \$6 | [JLC-3DP] |
 |   | Wiring frame - thumb      | 3D print (Resin)  |   2 |  \$2 | [JLC-3DP] |
+
+
+### LED
+
+|   | Part            | Type                     | Num | Cost      | Shops   |
+|---| ---             | ---                      | ---:| ---:      | ---     |
+|   | On/off switch   | C&K JS Series JS202011AQN|   2 |           | DigiKey |
+|   | LED bare        | 5 mm diffused red        |   2 | \$4 / 25  | [Adafruit](https://www.adafruit.com/product/299) |
+|   | LED smart       | SK6812-MINI-E            |   4 |  \$3 / 10 | [Digi-Key](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4960/14302512), [Keebio](https://keeb.io/collections/diy-parts/products/sk-6812-mini-e-rgb-leds-12-pack), [Adafruit](https://www.adafruit.com/product/4960), [KeyHive](https://keyhive.xyz/shop/rgb-leds) |
+
+
+### Display
+
+|   | Part            | Type                     | Num | Cost | Shop            |
+|---| ---             | ---                      | ---:| ---: | ---             |
+|   | Display         | Nice!View                |   2 | \$40 | [NiceKeyboards](https://nicekeyboards.com/nice-view#find-a-store) |
+|   | Holding washers |                          |   4 |  \$2 | [SendCutSend]      |
+|   | Screws M2 x 4   | button head              |   4 |  \$2 | McMaster Carr  |
+|   | Wire ribbon     | 30 AGW silicone stranded | ~30 cm |  \$5 |   |
+
 
 ### Bump-ons, Tenting, or Back-hook
 
@@ -109,21 +131,3 @@ The [shield wiki](https://github.com/mmccoyd/hillside_dactyl_shield/wiki)
 
 [SendCutSend]: https://sendcutsend.com
 [Amazon UGREEN]: https://www.amazon.com/UGREEN-Foldable-Phone-Stand-Holder/dp/B0C22V8WSF
-
-### LED
-
-|   | Part            | Type                     | Num | Cost      | Shops   |
-|---| ---             | ---                      | ---:| ---:      | ---     |
-|   | On/off switch   | side                     |   2 |           | DigiKey |
-|   | LED bare        | 5 mm diffused red        |   2 | \$4 / 25  | [Adafruit](https://www.adafruit.com/product/299) |
-|   | LED smart       | SK6812-MINI-E            |   4 |  \$3 / 10 | [Digi-Key](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4960/14302512), [Keebio](https://keeb.io/collections/diy-parts/products/sk-6812-mini-e-rgb-leds-12-pack), [Adafruit](https://www.adafruit.com/product/4960), [KeyHive](https://keyhive.xyz/shop/rgb-leds) |
-
-
-### Display
-
-|   | Part            | Type                     | Num | Cost | Shop            |
-|---| ---             | ---                      | ---:| ---: | ---             |
-|   | Display         | Nice!View                |   2 | \$40 | [NiceKeyboards](https://nicekeyboards.com/nice-view#find-a-store) |
-|   | Holding washers |                          |   4 |  \$2 | [SendCutSend]      |
-|   | Screws M2 x 4   | button head              |   4 |  \$2 | McMaster Carr  |
-|   | Wire ribbon     | 30 AGW silicone stranded | ~30 cm |  \$5 |   |
