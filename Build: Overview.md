@@ -27,14 +27,14 @@
 
 -   Body
     -   Insert the screw inserts
-    -   Insert the thumb amoebas
-        adding switches to keep the amoebas in place.
-        Testing with [QMK's config site](https://config.qmk.fm/#/test)
-    -   Insert the keywell amoebas
-    -   Insert the display and secure with washers and screws.
+    -   Insert switches to anchor the amoeba with
+    -   Insert the thumb amoebas, pressing onto the switches.
+    -   Insert the keywell amoebas, pressing onto the switches.
+    -   Test with [QMK's config site](https://config.qmk.fm/#/test)
+    -   Insert the display and secure with washer and screw.
     -   Plug the battery into the shield (if not already).
-    -   Position the LED as desired.
-    -   Screw the shield into the body, screw down.
+    -   Position the LED in its hole.
+    -   Position the shield in the body, screw down.
 
 -   Bottom plate
     -   Glue on the metal tenting plate.

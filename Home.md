@@ -6,16 +6,15 @@ It is an involved build with many parts to collect and build,
 
 ## Parts
 
--   [Parts](./Parts) describes one version of the parts you could use.
+-   [Parts](./Parts) describes the parts I used.
 -   Part options within some areas are mentioned in
-    the remaining parts pages in the side pages index.
-    Some are just scratch notes.
+    the remaining parts pages in the index.
 -   Maintaining a running "what to get from each store" is helpful
     for keeping things organized.
 
 ## Ordering 3D prints and PCBs
 
--   [Order 3D](./Order%203D) describes some 3D options at JLC.
+-   [Order 3D](./Order%203D) describes how I've ordered parts at JLC.
 -   Amoeba and shield information are in their wikis.
     -   [Amoeba Choc14](https://github.com/mmccoyd/hillside_amoeba_choc14)
     -   [Hillside Dactyl Shield](https://github.com/mmccoyd/hillside_dactyl_shield)
@@ -34,4 +33,5 @@ It is an involved build with many parts to collect and build,
 
 ## Other
 
+-   [Version Compatibility](./Version%20Compatibility)
 -   Change log

@@ -3,8 +3,7 @@
 I would suggest ordering not just the upper section and bottom plate,
   but also standalone thumb and keywell sections as wiring aids.
 Wiring the key matrix is much easier on a wiring frame
-  of just the keywell without the enclosing walls
-  and screw anchors.
+  of just the keywell without the enclosing walls.
 
 I've used [JLC3DP](https://jlc3dp.com/) to create my prints.
 It has worked well and I've no experience elsewhere.
@@ -48,6 +47,4 @@ JLC ships and changes 3D prints separately from PCB prints,
 
 ## Printing locally
 
-I don't know anything about printing locally.
-JLC3DP does magic and sends me printed things.
-I've limited knowledge of the details.
+I know very little about printing outside of using JLC.

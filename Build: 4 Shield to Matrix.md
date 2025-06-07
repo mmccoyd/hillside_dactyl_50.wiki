@@ -1,16 +1,16 @@
-# Build: Shield wires
+# Build: Shield to matrix wires
 
 ![Shield wires](./image/build/s4_shield_wires.png)
 
--   Matrix to Shield
+-   Shield to Matrix
     -   Rows: 4 wire ribbon cable 20 cm
     -   Cols: 6 wire ribbon cable 20 cm
     -   Thumbs: 2x 3-wire ribbon cable 23 cm
 
-- Display to Shield
+-  Shield to Display
     -   Ribbon cable
 
-# Build: Matrix to shield Overview
+# Build: Shield to matrix overview
 
 This likely the messiest part of Dactyl.
 As the ends of the rows and columns are spread all about
