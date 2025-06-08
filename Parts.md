@@ -1,8 +1,9 @@
 # Parts
 
 These are the parts I used.
-There are many other options;
-	the other parts pages mention some.
+But see also
+    [Parts: Alternatives](Parts:%20Alternatives) and
+    [Parts: Alternatives - wire](Parts:%20Alternatives%20-%20wire).
 
 The first column is for ✓ing off when a part is in hand, ordered, or deferred.
 The quantity is __as installed__, a few spares are handy. Costs are before tax and shipping.
@@ -15,7 +16,7 @@ The quantity is __as installed__, a few spares are handy. Costs are before tax a
 |   | Part                  | Type                           | Num | Cost | Shop                   |
 |---| ---                   | ---                            | ---:| ---: | ---                    |
 |   | Body              | 3D print (Resin or Nylon SLS)  |   2 | \$14 - \$40 | [JLC-3DP]       |
-|   | Bottom            | 3D print (Nylon SLS)           |   2 | \$14 | [JLC-3DP] or SendCutSend (metal) |
+|   | Bottom            | 3D print (Nylon SLS)           |   2 | \$14 | [JLC-3DP] |
 |   | Heat-set insert   | M3 x 4mm                       | 14 |  \$6 / 50| [Adafruit][Adafruit_screw_inset], [McMaster Carr][McMaster Carr_screw_inset], [DigiKey][DigiKey_screw_inset]  |
 |   | Screw - shield    | M3 x 6mm, button head                      | 4 |  \$6 / 100 | [McMaster Carr 18-8][McMaster-screwbutton]  |
 |   | Screw - bottom    | M3 x 6mm, countersink flat head standard   | 12 |  \$6 |  [McMaster Carr 18-8][McMaster-screwflat] |
@@ -34,8 +35,8 @@ The quantity is __as installed__, a few spares are handy. Costs are before tax a
 |---| ---            | ---                      | ---:| ---: | ---      |
 |   | Amoeba         | Choc 14 PCB 1.2 mm w/ PCBA         |  50 | \$22 / 120 | [JLC-PCB]|
 |   | Socket         | Mill-Max  7305-0-15-15-47-27-10-0  | 100 | \$33 | [Mouser][Mouser-millmax], [DigiKey][DigiKey-millmax] |
-|   | Wire single    | 30 AGW silicone stranded between amoeba   | ~4m |  \$5 | [Adafruit][Adafruit-wiresilicone]  |
-|   | Wire ribbon    | 30 AGW silicone stranded to shield        | ~4m |  \$5 | [Adafruit][Adafruit-ribbonsilicone] |
+|   | Wire single    | 30 AGW silicone stranded, between amoeba   | ~4m |  \$5 | [Adafruit][Adafruit-wiresilicone]  |
+|   | Wire ribbon    | 30 AGW silicone stranded, to shield        | ~4m |  \$5 | [Adafruit][Adafruit-ribbonsilicone] |
 
 [Mouser-millmax]: https://www.mouser.com/ProductDetail/Mill-Max/7305-0-15-15-47-27-10-0?qs=QVz7UnnaAAGZJgZDI7Hd%2FA%3D%3D
 [DigiKey-millmax]: https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/7305-0-15-15-47-27-10-0/1765737
@@ -46,7 +47,7 @@ The quantity is __as installed__, a few spares are handy. Costs are before tax a
 ### Shield and MCU
 
 The [shield wiki](https://github.com/mmccoyd/hillside_dactyl_shield/wiki)
-    provides more details, this is just an overview.
+    provides more details.
 
 |   | Part               | Type                  | Num | Cost | Shop            |
 |---| ---                | ---                   | ---:| ---: | ---             |
@@ -76,10 +77,10 @@ The [shield wiki](https://github.com/mmccoyd/hillside_dactyl_shield/wiki)
 
 
 ### Switches and Keycaps
-|   | Part          | Type                     | Num | Cost | Shop               |
-|---| ---           | ---                      | ---:| ---: | ---                |
-|   | Switch        | Choc v1                  | 50  | \$25 - \$45 |  [Lowprokb] |
-|   | Keycap        | Choc v1                  | 50  | \$20 - \$50 |  [MoErgo][MoErgo-cap], [SplitKB][SplitKB-cap], [Lowprokb][Lowprokb-cap], [Asymplex][Asymplex-cap] |
+|   | Part          | Type             | Num | Cost | Shop               |
+|---| ---           | ---              | ---:| ---: | ---                |
+|   | Key switch    | Choc v1          | 50  | \$25 - \$45 |  [Lowprokb] |
+|   | Keycap        | Choc v1          | 50  | \$20 - \$50 |  [MoErgo][MoErgo-cap], [SplitKB][SplitKB-cap], [Lowprokb][Lowprokb-cap], [Asymplex][Asymplex-cap] |
 
 [Lowprokb]: https://lowprokb.ca/products/ambients-silent-choc-switches
 [MoErgo-cap]: https://www.moergo.com/collections/moergo-keycap-collection
@@ -113,9 +114,11 @@ The [shield wiki](https://github.com/mmccoyd/hillside_dactyl_shield/wiki)
 |   | Part            | Type                     | Num | Cost | Shop            |
 |---| ---             | ---                      | ---:| ---: | ---             |
 |   | Display         | Nice!View                |   2 | \$40 | [NiceKeyboards](https://nicekeyboards.com/nice-view#find-a-store) |
-|   | Holding washers |                          |   4 |  \$2 | [SendCutSend]      |
-|   | Screws M2 x 4   | button head              |   4 |  \$2 | McMaster Carr  |
+|   | Holding washer  | custom (or hot glue)     |   2 |  \$2 | [SendCutSend]      |
+|   | Screw           | M2 x 4 button head       |   2 |  \$2 | [McMaster Carr 18-8][display-screw]  |
 |   | Wire ribbon     | 30 AGW silicone stranded | ~30 cm |  \$5 |   |
+
+[display-screw]: https://www.mcmaster.com/92095A451/
 
 
 ### Bump-ons, Tenting, or Back-hook

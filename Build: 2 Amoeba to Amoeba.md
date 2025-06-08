@@ -1,7 +1,4 @@
-# Build: Matrix: Between switches
-
-
-![Wire Amoeba](./image/build/s1_wire_in_panel.png)
+<img src="./image/build/s1_wire_in_panel.png" width=40%>
 
 You can do much of the matrix wiring with the amoeba
   still in the panel.
@@ -140,7 +137,7 @@ Working in phases, break apart the panel
 ### Finish the half done row wires
 
 
-![Wire Amoeba](./image/build/s2_wire_in_frame.png)
+<img src="./image/build/s2_wire_in_frame.png" width=40%>
 
 I've done these from the bottom/wire side,
     as flipping the over to do from the tail side is too much work.
