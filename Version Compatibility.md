@@ -1,5 +1,3 @@
-# Version Compatibility
-
 We try to avoid breaking changes, but they can be necessary.
 
 

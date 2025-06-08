@@ -1,6 +1,4 @@
 
-## Generally
-
 These are suggestions and things that worked.
 
 

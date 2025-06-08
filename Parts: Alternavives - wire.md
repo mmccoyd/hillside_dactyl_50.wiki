@@ -1,5 +1,3 @@
-# Part alternatives - wire
-
 Most any small-gauge wire will work, but each has pros and cons.
 
 -   Solid is easy to deal with.

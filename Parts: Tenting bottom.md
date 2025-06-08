@@ -1,5 +1,3 @@
-# Tenting: Bottom plate options
-
 The bottom plate has a 58 mm diameter by .5 mm deep oval indent for either a
     phone stand iron ring or a larger iron plate.
 Either allows connecting to a magnetic phone stand with a 3D printed

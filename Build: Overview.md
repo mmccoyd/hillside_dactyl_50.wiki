@@ -1,8 +1,3 @@
-# Build: Overview
-
-
-## Steps
-
 -   MCU
     -   Flash with firmware with a basic keymap.
 

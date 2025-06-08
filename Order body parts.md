@@ -1,5 +1,3 @@
-# Ordering 3D prints
-
 I would suggest ordering not just the upper section and bottom plate,
   but also standalone thumb and keywell sections as wiring aids.
 Wiring the key matrix is much easier on a wiring frame

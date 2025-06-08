@@ -1,5 +1,3 @@
-# Trouble shooting
-
 -   Power
     -   Is the wired *or* battery power jumper soldered shut?
         But not both.

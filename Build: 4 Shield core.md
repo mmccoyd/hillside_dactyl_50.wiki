@@ -1,6 +1,4 @@
-# Build: Shield
-
-![Shield core](./image/build/s4_shield_core.png)
+<img src="./image/build/s4_shield_core.png" width=40%>
 
 It is best to add the small parts to the shield
     before adding a nest of wires above it.

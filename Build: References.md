@@ -1,5 +1,3 @@
-# Build: References
-
 These are some references that may be of use.
 
 

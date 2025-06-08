@@ -1,5 +1,3 @@
-# Bottom and tenting
-
 I've used a .4 mm spring steel oval super-glued into the recess in the bottom
 plate.
 With generous glue, it seems secure.

@@ -1,5 +1,3 @@
-# Parts
-
 These are the parts I used.
 But see also
     [Parts: Alternatives](Parts:%20Alternatives) and

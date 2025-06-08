@@ -1,6 +1,4 @@
-
-
-![Body stuffed](./image/build/s5_body_stuffed.png)
+<img src="./image/build/s5_body_stuffed.png" width=40%>
 
 ## Body prep
 
@@ -16,7 +14,7 @@ Though managing the tangle of wires and boards is work.
 -   Adding switches
 -   Adding keycaps
 
-# Display
+## Display
 
 It can't go straight down at its final spot, even tilted,
     as the keywell wall is in the way.
@@ -32,4 +30,4 @@ around the display bevel.
 Hot glue for the keywell edge is an option that avoids that.
 
 
-![Body shield in](./image/build/s5_body_shield_in.png)
+<img src="./image/build/s5_body_shield_in.png" width=40%>

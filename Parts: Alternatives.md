@@ -1,5 +1,3 @@
-# Pointers to some alternate parts
-
 In several places, many parts would work. Here are a few alternatives.
 
 For parts on the shield, see the shield wiki.

@@ -1,5 +1,3 @@
-# Tenting: Magnetic Stand
-
 The common approach is to have the keyboard base attracted to a magnetic stand.
 
 ## UGREEN Magnetic Phone Stand
