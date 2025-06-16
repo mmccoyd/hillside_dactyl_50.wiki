@@ -14,7 +14,7 @@
 
 This likely the messiest part of Dactyl.
 As the ends of the rows and columns are spread all about
-and when you're done you want every thing to fit in the case
+and when you're done you want everything to fit in the body
 yet still be able to lift things out a bit if needed.
 
 

@@ -22,6 +22,9 @@ Longer is rarely bad, but these try to stay reasonably trim.
 
 ### Rows
 
+Note: These wire lengths are likely right, but check.
+They have evolved over time.
+
 For main area (before stripping each end 5 mm):
 
 | P |    | P |    | R |    | M |    | I |    | I |

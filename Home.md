@@ -1,25 +1,24 @@
 <image of  D50>
 
-This wiki outlines the
-    [Hillside Dactyl 50](https://github.com/mmccoyd/hillside_dactyl_50)
-    parts and build.
-It's an involved build with many parts to collect and integrate,
+This wiki outlines the parts and build for the
+    [Hillside Dactyl 50](https://github.com/mmccoyd/hillside_dactyl_50).
+It is a more advanced build with many parts to collect and integrate,
     so it isn't recommended as a first keyboard build.
 
 
 ## Parts
 
--   [Parts](./Parts) describes the parts I used,
-    see [Parts: Alternatives](./Parts:%20Alternatives) has other options.
+-   The [parts](./Parts) I used are listed as well as some
+     [alternative options](./Parts:%20Alternatives).
 -   Maintaining a running "what to get from each store" is helpful
     for keeping things organized.
 
 
-## Ordering body parts and PCBs
+## Ordering 3D body parts and PCBs
 
--   [Order body parts](./Order%20body%20parts) describes ordering parts at
-    JLC3DP.
--   Amoeba and shield PCB information and ordering are in their wikis.
+-   [Ordering body](./Ordering%20body) describes ordering the 3D printed
+    body parts at JLC3DP.
+-   The amoeba and shield wikis have ordering and build information for them
     -   [Amoeba Choc14](https://github.com/mmccoyd/hillside_amoeba_choc14)
     -   [Hillside Dactyl Shield](https://github.com/mmccoyd/hillside_dactyl_shield)
 -   You don't *need* the amoebas or shield, you could just wire
@@ -29,7 +28,9 @@ It's an involved build with many parts to collect and integrate,
 
 ## Building
 
--   [Overview](./Build:%20Overview)
+Build details are in the individual build stage pages.
+
+-   [Outline](./Build:%20Outline)
 -   [References](./Build:%20References)
 
 

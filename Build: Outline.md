@@ -2,26 +2,27 @@
     -   Flash with firmware with a basic keymap.
 
 -   Amoeba Mill-Max
+    -   Insert and solder, aligned by switches
 -   Amoeba matrix wires
-    -   Between Amoebas wires in panel
-        -   While still in panel
-            -   Solder both ends of short wires
-            -   Solder one end of long wires
+    -   Wire in panel between Amoebas
+        -   Solder both ends of short wires
+        -   Solder one end of long wires
     -   Separate the amoebas from the panel
-    -   Solder remaining end of long wires
+    -   Solder remaining end of long wires.
         It helps to use the keywell frame as a guide.
 
 -   Shield
     -   Add the core components.
-        Test MCU row and column connections with a jumper wire.
+    -   Test MCU row and column connections with a jumper wire.
 -   Shield wires from matrix and display
     -   Wire the matrix rows, columns, and thumbs to the shield.
-        Test at the switch contacts.
+    -   Test at the switch contacts.
     -   Wire the display to the shield.
     -   Test the switches, LEDs, and display.
 
 -   Body
     -   Insert the screw inserts
+    -   Add Velcro strip to battery and front thumb wall
     -   Insert switches to anchor the amoeba with
     -   Insert the thumb amoebas, pressing onto the switches.
     -   Insert the keywell amoebas, pressing onto the switches.
@@ -37,6 +38,3 @@
 
 -   Finally
     -   Add keycaps
-
--   Optional
-    -   Back hook: Glue the magnets into body and hook

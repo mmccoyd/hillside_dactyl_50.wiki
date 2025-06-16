@@ -19,7 +19,7 @@ Of the JLC materials, I've used
     -   I tested it for the wiring test frame.
         But I've not stress tested it much yet.
 
-## Order checks staging
+## Order staging checks
 
 JLC worries that the bottom plate may warp, as it is
     overall 3 mm thin and fairly wide and 2.5 mm under the tenting plate.

@@ -50,10 +50,10 @@ The [shield wiki](https://github.com/mmccoyd/hillside_dactyl_shield/wiki)
 |   | Part               | Type                  | Num | Cost | Shop            |
 |---| ---                | ---                   | ---:| ---: | ---             |
 |   | Shield             | PCB 1.6 mm with PCBA  |   2 | \$30 / 5 pair | [JLC-PCB]|
-|   | MCU Socket         | Mill-Max ultra low 315-43-112-41-003000    |   4 |     | [DigiKey][DigiKey-socketrow]        |
-|   | Socket Pins        | Mill-Max 3320-0-00-15-00-00-03-0 |  48 |    | [DigiKey][DigiKey-pins]
+|   | MCU Socket         | Mill-Max *ultra low* 315-43-112-41-003000    |   4 |  \$10   | [DigiKey][DigiKey-socketrow]        |
+|   | Socket Pins        | Mill-Max 3320-0-00-15-00-00-03-0 |  48 |  \$5  | [DigiKey][DigiKey-pins]
 |   | MCU                | Nice!Nano wireless    |   2 | \$50 |  [Nice!nano] |
-|   | Reset switch       | APEM MJTP1117         |   2 |      | DigiKey         |
+|   | Reset switch       | APEM MJTP1117         |   2 | \$2     | [DigiKey][reset-switch]         |
 
 [JLC-PCB]: https://cart.jlcpcb.com/quote
 [DigiKey-socketrow]: https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/315-43-112-41-003000/4455232
@@ -61,18 +61,20 @@ The [shield wiki](https://github.com/mmccoyd/hillside_dactyl_shield/wiki)
 [Nice!nano]: https://nicekeyboards.com/nice-nano
 [LittleKeyboards-mcu]: https://www.littlekeyboards.com/collections/mcus/products/nice-nano
 [NiceKeyboards-mcu]: https://nicekeyboards.com/nice-nano/#find-a-store
+[reset-switch]: https://www.digikey.com/en/products/detail/apem-inc/MJTP1117/1795496?gclsrc=aw.ds
 
 
 ### Battery
 |   | Part            | Type                        | Num | Cost | Shop    |
 |---| ---             | ---                         | ---:| ---: | ---     |
-|   | On/off switch   | C&K JS Series JS202011AQN   |   2 |      | DigiKey |
-|   | JST Jack        | JST-PH 2-pin horizontal     |   2 | \$2  | [DigiKey][DigiKey-jst] |
-|   | Battery         | JST-PH plug 2-pin, ~400 mAh |   2 | \$14 | [Adafruit][Adafruit-bat]  |
+|   | On/off switch   | C&K JS Series JS202011AQN   |   2 |  \$2    | [DigiKey][onoff-switch] |
+|   | JST Jack        | JST-PH 2-pin horizontal     |   2 | \$1  | [DigiKey][DigiKey-jst] |
+|   | Battery         | JST-PH plug 2-pin, ~250 mAh |   2 | \$14 | [Adafruit][Adafruit-bat]  |
+|   | Velcro strips   | stick on                    | ~3" | \$5  |         |
 
 [Adafruit-bat]: https://www.adafruit.com/category/574
 [DigiKey-jst]: https://www.digikey.com/en/products/detail/jst-sales-america-inc/S2B-PH-K-S/926626
-
+[onoff-switch]: https://www.digikey.com/en/products/detail/c-k/JS202011AQN/1640096?gclsrc=aw.ds
 
 ### Switches and Keycaps
 |   | Part          | Type             | Num | Cost | Shop               |
@@ -102,7 +104,7 @@ The [shield wiki](https://github.com/mmccoyd/hillside_dactyl_shield/wiki)
 
 |   | Part            | Type                     | Num | Cost      | Shops   |
 |---| ---             | ---                      | ---:| ---:      | ---     |
-|   | On/off switch   | C&K JS Series JS202011AQN|   2 |           | DigiKey |
+|   | On/off switch   | C&K JS Series JS202011AQN|   2 | \$2          |[DigiKey][onoff-switch] |
 |   | LED bare        | 5 mm diffused red        |   2 | \$4 / 25  | [Adafruit](https://www.adafruit.com/product/299) |
 |   | LED smart       | SK6812-MINI-E            |   4 |  \$3 / 10 | [Digi-Key](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4960/14302512), [Keebio](https://keeb.io/collections/diy-parts/products/sk-6812-mini-e-rgb-leds-12-pack), [Adafruit](https://www.adafruit.com/product/4960), [KeyHive](https://keyhive.xyz/shop/rgb-leds) |
 
@@ -114,10 +116,10 @@ The [shield wiki](https://github.com/mmccoyd/hillside_dactyl_shield/wiki)
 |   | Display         | Nice!View                |   2 | \$40 | [NiceKeyboards](https://nicekeyboards.com/nice-view#find-a-store) |
 |   | Holding washer  | custom (or hot glue)     |   2 |  \$2 | [SendCutSend]      |
 |   | Screw           | M2 x 4 button head       |   2 |  \$2 | [McMaster Carr 18-8][display-screw]  |
-|   | Wire ribbon     | 30 AGW silicone stranded | ~30 cm |  \$5 |   |
+|   | Ribbon 5-wire   | 30 AGW silicone stranded | ~30 cm |  \$5 | [Adafruit][ribbon-wire]  |
 
 [display-screw]: https://www.mcmaster.com/92095A451/
-
+[ribbon-wire]: https://www.adafruit.com/product/3890
 
 ### Bump-ons, Tenting, or Back-hook
 

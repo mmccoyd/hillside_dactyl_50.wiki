@@ -4,8 +4,14 @@ For parts on the shield, see the shield wiki.
 
 ## Battery sizes
 
+Many sizes fit in the case, thought only the smaller few attache easily
+    to the inner wall.
+
 -   110 mAh 301230 are what people use under the MCU on flat boards.
 -   150 mAh 402025 is a small upgrade.
+
+Larger ones need some more involved method of securing them.
+
 -   400 mAh 801735 fit well and are readily available.
 -   Larger would fit, but I've not experimented with them.
 
@@ -76,15 +82,18 @@ Mill-Max choices:
         -   100 / \$6
         -   https://www.mcmaster.com/92125A126/
 
+
 ## MCU sockets
 
-The back USB hole height is cut for the Mill-Max ultra-low profile sockets.
+You need the *ultra-low* profile Mill-Max sockets
+    to align with the back USB hole height in the body.
+
 
 ## Bare LED
 
 Any diffuse 5 mm LED with low voltage (red) should be fine.
 
-To deep dive into output and viewing angle,
+For other options of output and viewing angle,
 you could browse
 [DigiKey](https://www.digikey.com/en/products/filter/led-indication-discrete/105)
 filtering for:
@@ -98,10 +107,11 @@ filtering for:
 ## Keycaps
 
 The following stock keycaps fit fine in the keywell and thumb cluster:
-    MBK, MoErgo MCC, LoProKB LDSA, Asymplex Chicago Steno, 
+    MBK, MoErgo MCC, LoProKB LDSA, Asymplex Chicago Steno,
 I expect the LoProKB DDC would fit fine as well.
 I think cylindrical ones make the most sense,
-    and the slight extra contour of the Asymplex is nice.
+    and the few extra degrees of column curve with the Asymplex is nice.
+
 
 ## Amoeba screws: M1.6 screws self threading for plastic
 
@@ -111,5 +121,3 @@ To possibly attach Amoebas to case for frequent travel
 
 - https://www.mcmaster.com/96817A401/  5 mm
 - https://www.mcmaster.com/99461A505/  1/8" too short..?
-
-
