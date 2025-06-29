@@ -1,4 +1,4 @@
-<image of  D50>
+![D50 both from above](./image/d50_both_above.png)
 
 This wiki outlines the parts and build for the
     [Hillside Dactyl 50](https://github.com/mmccoyd/hillside_dactyl_50).
@@ -16,7 +16,7 @@ It is a more advanced build with many parts to collect and integrate,
 
 ## Ordering 3D body parts and PCBs
 
--   [Ordering body](./Ordering%20body) describes ordering the 3D printed
+-   [Ordering the body](./Ordering%20body) describes ordering the 3D printed
     body parts at JLC3DP.
 -   The amoeba and shield wikis have ordering and build information for them
     -   [Amoeba Choc14](https://github.com/mmccoyd/hillside_amoeba_choc14)
