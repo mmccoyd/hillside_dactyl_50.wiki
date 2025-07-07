@@ -7,12 +7,25 @@
 
 ## Display
 
-It can't go straight down at its final spot, even tilted,
+The end of the display with the wires to the shield goes toward the front
+    edge of the dactyl body.
+There are tiny recesses in the body there to match any wire tips poking up.
+
+Watch out for the ribbon cable on the display unit itself,
+    on the other end of the display.
+There is a notch for it in the back part of the display socket,
+    but it is not a very big notch.
+
+Also the tolerances here are much closer than for the amoeba sockets. 
+
+In the current released body version,
+the display can't go straight down at its final spot, even tilted,
     as the keywell side wall is in the way.
-It needs to go in slightly toward the user of that to get under the keywell
+It needs to go in slightly toward the user to get under the keywell
     wall.
 Then it can slide forward, angled, to its final spot.
 And finally rotate the keywell edge down into the recess.
+This access is easier in the snapshot version on the dev branch.
 
 If you use a screw and washer to secure the keywell side,
 fully screwed in it will create a slight bump on the upper body
