@@ -38,4 +38,5 @@ Build details are in the individual build stage pages.
 
 -   [Troubleshooting](./Troubleshooting)
 -   [Version compatibility](./Version%20compatibility)
+-   [Other choc keywell options](./Other%20Choc%20Keywell)
 -   Change log
